@@ -1,0 +1,8 @@
+{
+  "appId": "com.mergifystudios.recipekeeper",
+  "appName": "Recipe Keeper",
+  "webDir": "www",
+  "server": {
+    "androidScheme": "https"
+  }
+}
