@@ -282,7 +282,7 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
       <div class="kick">Cook · Scale · Shop</div>
       <h1>Every recipe, kept for good.</h1>
       <p>Recipe Keeper is a cookbook that lives entirely on your phone. Save every recipe you own — no cap on the shelf, no account, nothing uploaded anywhere — then scale it to the table you're feeding, cook it with built-in timers, and turn it into a grocery list.</p>
-      <p>The big recipe apps moved unlimited recipes behind a subscription and capped the free shelf at 50. This one doesn't play that game: the keeper itself is free, and Pro is a single $0.99 payment.</p>
+      <p>The big recipe apps moved unlimited recipes behind a subscription and capped the free shelf at 50. This one doesn't play that game: everything is included, and nothing is held back behind a second paywall.</p>
       <div class="rowline">
         <div class="ball" aria-hidden="true">
           <svg viewBox="0 0 120 120" fill="none" stroke="var(--accent)" stroke-width="2.4" stroke-linecap="round" opacity="0.9">
@@ -306,11 +306,11 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
 
     <div class="sec">What it does</div>
     <div class="card">
-      <p><b>A shelf with no cap games.</b> Type recipes in, or paste one in from anywhere (Pro) — a notes app, a web page, a family email. Free keeps 25 recipes; Pro keeps every recipe you'll ever save.</p>
+      <p><b>A shelf with no cap games.</b> Type recipes in, or paste one in from anywhere — a notes app, a web page, a family email. Keep every recipe you'll ever save.</p>
       <p><b>Scaling that does the fractions.</b> The recipe serves 4 but six are coming? Move the servings dial and every ingredient follows — 2 cups of flour becomes 3, ½ tsp of salt becomes ¾ — in kitchen fractions, not decimal soup.</p>
-      <p><b>Timers where you cook.</b> Start a timer right on the recipe — pasta, resting dough, the roast. Timers are honest clocks: leave the app, come back, they're still right. Free runs one at a time; Pro runs four.</p>
-      <p><b>A grocery list that writes itself.</b> Pick the recipes you're cooking this week (Pro) and Recipe Keeper merges the ingredients — the two onions from one recipe and the onion from another land on one line, already scaled.</p>
-      <p><b>Files you own.</b> With Pro, export the whole cookbook as plain JSON or CSV, or back it up to a single file you keep. Your recipes are never locked inside this app.</p>
+      <p><b>Timers where you cook.</b> Start a timer right on the recipe — pasta, resting dough, the roast. Timers are honest clocks: leave the app, come back, they're still right. Run up to four at a time.</p>
+      <p><b>A grocery list that writes itself.</b> Pick the recipes you're cooking this week and Recipe Keeper merges the ingredients — the two onions from one recipe and the onion from another land on one line, already scaled.</p>
+      <p><b>Files you own.</b> Export the whole cookbook as plain JSON or CSV, or back it up to a single file you keep. Your recipes are never locked inside this app.</p>
     </div>
 
     <div class="sec">See it working</div>
@@ -320,54 +320,44 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
       <p>Every line rescales on the spot: <b>3 cups flour</b>, <b>¾ tsp salt</b>, <b>1⅞ cups milk</b>, <b>3 eggs</b>. No calculator, no sticky note of crossed-out numbers — and the original recipe is untouched underneath, ready to scale back down tomorrow.</p>
     </div>
 
-    <div class="sec">Free vs Pro — honestly</div>
+    <div class="sec">Everything is included</div>
     <div class="card">
-      <h3>Free <span class="pill green">Forever</span></h3>
-      <p>Cooking is never paywalled. Scaling, the recipe shelf up to 25, and a working timer are free, with no ads and no account — on a phone that never sends your recipes anywhere.</p>
+      <h3>Everything is included <span class="pill green">Full edition</span></h3>
+      <p>This is the full edition of Recipe Keeper. Everything is included — no in-app purchases, nothing held back. Cooking is never paywalled, and neither is anything else.</p>
       <ul class="ticks">
-        <li>Up to 25 recipes, typed in by hand, with categories, favorites and search</li>
+        <li>Unlimited recipes, typed in by hand, with categories, favorites and search</li>
         <li>Serving scaling on every recipe, with kitchen-fraction amounts</li>
-        <li>One cooking timer at a time, right on the recipe</li>
+        <li>Up to four cooking timers at a time, right on the recipe</li>
+        <li>Paste import — bring a recipe in from anywhere in seconds</li>
+        <li>Grocery lists merged and scaled from your chosen recipes</li>
+        <li>Plain-file export (JSON + CSV) and backup &amp; restore — files you own</li>
         <li>Ingredient check-off and step-by-step cooking view</li>
         <li>Works completely offline — your recipes never leave your phone</li>
       </ul>
-    </div>
-    <div class="card">
-      <h3>Pro <span class="pill amber">One time</span></h3>
-      <div class="price-line num">$0.99 <small>· one time · yours forever · no subscription</small></div>
-      <p>Pro is for the whole cookbook and the week-at-once cooking. It changes nothing about the recipes you already keep — it removes the shelf limit and adds the power tools.</p>
-      <ul class="ticks">
-        <li>Unlimited recipes — the whole cookbook, not 25</li>
-        <li>Paste import — bring a recipe in from anywhere in seconds</li>
-        <li>Up to four timers running at once</li>
-        <li>Grocery lists merged and scaled from your chosen recipes</li>
-        <li>Plain-file export (JSON + CSV) and backup &amp; restore — files you own</li>
-      </ul>
-      <button class="btn primary block" style="margin-top:12px" id="landing-pro">See Pro</button>
     </div>
 
     <div class="sec">How it works</div>
     <div class="card">
       <ol class="steps">
         <li><b>Add a recipe.</b> Tap + New recipe, give it a title, servings and time, then add ingredients (amount, unit, name) and the steps, one per line.</li>
-        <li><b>Or paste one in (Pro).</b> Copy a recipe from anywhere, tap Import from text, paste — Recipe Keeper splits it into title, ingredients and steps for you to check.</li>
+        <li><b>Or paste one in.</b> Copy a recipe from anywhere, tap Import from text, paste — Recipe Keeper splits it into title, ingredients and steps for you to check.</li>
         <li><b>Open it to cook.</b> Ingredients you can tick off as you measure, steps you can tick off as you finish them.</li>
         <li><b>Scale it.</b> Tap − or + on the servings dial; every amount follows, in kitchen fractions.</li>
         <li><b>Start a timer</b> on the recipe — name it ("Pasta") and pick the minutes. It keeps honest time even if you leave the app.</li>
-        <li><b>Plan the shop (Pro):</b> on any recipe, tap “Add to grocery list”, choose the servings, and the ingredients land on the Grocery tab — merged with everything else you're cooking.</li>
-        <li><b>Keep it forever (Pro):</b> export the cookbook as a plain file, or back it up and restore it on a new phone.</li>
+        <li><b>Plan the shop:</b> on any recipe, tap “Add to grocery list”, choose the servings, and the ingredients land on the Grocery tab — merged with everything else you're cooking.</li>
+        <li><b>Keep it forever:</b> export the cookbook as a plain file, or back it up and restore it on a new phone.</li>
       </ol>
     </div>
 
     <div class="card">
       <h3>New to Recipe Keeper?</h3>
-      <p>The full guide explains every screen in plain words — the recipe form, scaling, timers, paste import, grocery lists, export, backup and Pro.</p>
+      <p>The full guide explains every screen in plain words — the recipe form, scaling, timers, paste import, grocery lists, export and backup.</p>
       <button class="btn block" id="landing-help">Read the full guide</button>
     </div>
 
     <div class="card">
       <h3>The never-hostage promise</h3>
-      <p>A recipe collection takes years to build. Recipe Keeper can't hold it hostage: there is no account, no server and no sync — your cookbook lives on this phone, and with Pro it leaves in a plain file whenever you say so.</p>
+      <p>A recipe collection takes years to build. Recipe Keeper can't hold it hostage: there is no account, no server and no sync — your cookbook lives on this phone, and it leaves in a plain file whenever you say so.</p>
     </div>
 
     <p class="foot">Recipe Keeper keeps everything on this device.<br>No account · No ads · No tracking · Works offline</p>
@@ -400,7 +390,7 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
     <div id="rec-list"></div>
     <div class="btnrow" style="margin-top:4px">
       <button class="btn primary" id="btn-add-recipe">+ New recipe</button>
-      <button class="btn" id="btn-import">Import from text <span class="protag">PRO</span></button>
+      <button class="btn" id="btn-import">Import from text</button>
     </div>
     <p class="foot" id="rec-foot"></p>
   </section>
@@ -418,9 +408,8 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
       <div class="bt"><b>Grocery list</b><span id="gro-sub">Built from your recipes</span></div>
     </div>
     <div id="gro-gate" class="card" style="display:none">
-      <h3>Grocery lists are Pro</h3>
+      <h3>Grocery lists are included</h3>
       <p>Open any recipe, tap “Add to grocery list”, and its ingredients land here — scaled to the servings you chose and merged with the rest of the week's cooking, so the onions from two recipes land on one line.</p>
-      <button class="btn primary block" id="gro-seepro">See Pro</button>
     </div>
     <div id="gro-list"></div>
     <div id="gro-actions" style="display:none">
@@ -443,23 +432,19 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
           <path d="M30 45h17M30 56h17M30 67h12M61 45h17M61 56h17M61 67h12" stroke-width="5"/>
         </svg>
       </div>
-      <div class="bt"><b>More</b><span>Pro, your files, settings</span></div>
+      <div class="bt"><b>More</b><span>Everything included, your files, settings</span></div>
     </div>
 
-    <div class="sec">Recipe Keeper Pro</div>
+    <div class="sec">Recipe Keeper — full edition</div>
     <div class="card">
-      <h3 id="pro-state-title">Free version</h3>
-      <p id="pro-state-sub">Cooking, scaling and one timer are fully free. Pro adds the unlimited shelf, paste import, four timers, grocery lists and your files.</p>
-      <div class="price-line num">$0.99 <small>· one time · no subscription</small></div>
-      <button class="btn primary block" id="btn-gopro">Unlock Pro — $0.99</button>
+      <h3 id="pro-state-title">Everything is included</h3>
+      <p id="pro-state-sub">Unlimited recipes, paste import, four timers, grocery lists, export and backup — everything is included. No in-app purchases, nothing held back.</p>
       <div class="btnrow" style="margin-top:10px">
-        <button class="btn" id="btn-restore-purchase">Restore purchase</button>
-        <button class="btn" id="btn-pro-screen">What Pro adds</button>
+        <button class="btn" id="btn-pro-screen">What's included</button>
       </div>
-      <p id="billing-status" style="margin-top:10px; font-size:13px; color:var(--muted)"></p>
     </div>
 
-    <div class="sec">Your files <span class="protag">PRO</span></div>
+    <div class="sec">Your files</div>
     <div class="card">
       <p>Your cookbook, in plain files you own — shared as files you choose where to save.</p>
       <div class="btnrow">
@@ -476,7 +461,7 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
     <div class="sec">Guide</div>
     <div class="card">
       <h3>How Recipe Keeper works</h3>
-      <p>Every screen and every feature explained in full — the recipe form, scaling, timers, paste import, grocery lists, export, backup and Pro.</p>
+      <p>Every screen and every feature explained in full — the recipe form, scaling, timers, paste import, grocery lists, export and backup.</p>
       <button class="btn block" id="more-help">Open the guide</button>
     </div>
 
@@ -550,7 +535,7 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
     <div class="card">
       <div id="d-timers"></div>
       <button class="btn block" id="btn-add-timer" data-testid="btn-add-timer" style="margin-top:10px">+ Add a timer</button>
-      <p style="font-size:13px; color:var(--muted); margin:10px 0 0" id="timer-limit-note">Free runs one timer at a time. Pro runs four.</p>
+      <p style="font-size:13px; color:var(--muted); margin:10px 0 0" id="timer-limit-note">Up to four timers at once.</p>
     </div>
 
     <div class="card" id="d-notes-card" style="display:none">
@@ -558,7 +543,7 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
       <p id="d-notes"></p>
     </div>
 
-    <button class="btn block" id="btn-groadd">Add to grocery list <span class="protag">PRO</span></button>
+    <button class="btn block" id="btn-groadd">Add to grocery list</button>
     <div class="btnrow" style="margin-top:10px">
       <button class="btn" id="btn-cooked">Cooked it!</button>
       <button class="btn" id="btn-fav">☆ Favorite</button>
@@ -588,8 +573,8 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
       <p>Open the recipe and tap <b>Edit</b> — the same form, everything pre-filled. <b>Delete</b> sits at the bottom of the edit form and always asks for confirmation first.</p>
       <h4>Finding recipes</h4>
       <p>The search box on the Recipes tab matches titles <b>and ingredient names</b> — search "chicken" and every recipe using chicken shows up. The chips filter by category, or show only favorites.</p>
-      <h4>The free limit</h4>
-      <p>Free covers <b>25 recipes</b> with full cooking features. When you try to add a 26th, Recipe Keeper offers Pro instead. Your existing recipes are never locked, hidden or deleted, whatever you decide.</p>
+      <h4>No recipe limit</h4>
+      <p>There is no recipe limit — keep as many recipes as you like, all with full cooking features. Your recipes are never locked, hidden or deleted.</p>
     </div>
 
     <div class="sec">Scaling</div>
@@ -614,10 +599,10 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
     <div class="card">
       <p>On any recipe, tap <b>+ Add a timer</b>, name it and set the minutes (or tap a preset). The timer shows on the recipe and as a chip on Home and Recipes while it runs, so it's one glance away.</p>
       <p>Timers are <b>honest clocks</b>: each one remembers the wall-clock time it should finish, so leaving the app, locking the phone, or even restarting it doesn't stretch or shrink a timer. When a timer finishes it stays on screen marked <b>Done</b> until you clear it — the app has no permission to make noise or notifications, so check back on it like a kitchen timer you can see.</p>
-      <p>Free runs <b>one</b> timer at a time; Pro runs <b>four</b>. Tap × on a timer to cancel or clear it.</p>
+      <p>Run up to <b>four</b> timers at a time. Tap × on a timer to cancel or clear it.</p>
     </div>
 
-    <div class="sec">Paste import — Pro</div>
+    <div class="sec">Paste import</div>
     <div class="card">
       <p>Copy a recipe from anywhere — a web page, a notes app, an email — then tap <b>Import from text</b> on the Recipes tab and paste. Recipe Keeper reads the text and splits it into a title, ingredients and steps:</p>
       <ul class="ticks">
@@ -626,33 +611,32 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
         <li>Lines under <b>Directions / Instructions / Method</b> — or after the ingredients — become steps, with their numbers stripped.</li>
         <li>A "Serves 4" or "30 min" anywhere in the text fills in servings and time.</li>
       </ul>
-      <p>You always see the split before anything is saved, and the recipe opens in the normal edit form afterwards, so fixing a misread line takes seconds. Import is a Pro feature; typing recipes in by hand is always free.</p>
+      <p>You always see the split before anything is saved, and the recipe opens in the normal edit form afterwards, so fixing a misread line takes seconds.</p>
     </div>
 
 
-    <div class="sec">Grocery lists — Pro</div>
+    <div class="sec">Grocery lists</div>
     <div class="card">
       <p>On any recipe, tap <b>Add to grocery list</b> and choose the servings you're shopping for. The ingredients land on the Grocery tab, scaled to those servings.</p>
       <p>Ingredients from different recipes <b>merge</b>: if two recipes need onions in the same unit, they land on one line with the amounts added. Different units stay on separate lines — Recipe Keeper never guesses a conversion. Tick items off at the store, export the list as a plain text file, and clear what's ticked when you're home.</p>
     </div>
 
-    <div class="sec">Export — Pro</div>
+    <div class="sec">Export</div>
     <div class="card">
       <p><b>Export JSON</b> writes the complete cookbook in one structured file. <b>Export CSV</b> writes one row per ingredient — recipe, category, servings, amount, unit, ingredient — readable in any spreadsheet.</p>
-      <p>Both are shared as plain files you choose where to save: yours to keep, send or archive. Export and backup are Pro features; cooking never is.</p>
+      <p>Both are shared as plain files you choose where to save: yours to keep, send or archive.</p>
     </div>
 
-    <div class="sec">Backup &amp; restore — Pro</div>
+    <div class="sec">Backup &amp; restore</div>
     <div class="card">
       <p>A <b>backup</b> is a single JSON file holding every recipe, your grocery list, and your appearance and opening-screen settings. <b>Restore</b> replaces what's on the phone with the file's contents — only after you confirm.</p>
       <p>The file is checked completely <b>before</b> anything changes: if it isn't a valid Recipe Keeper backup, nothing is touched and you get a message saying so. Tip: keep a backup somewhere off the phone — email it to yourself, or keep it in your files — so a lost phone isn't a lost cookbook.</p>
     </div>
 
-    <div class="sec">Pro</div>
+    <div class="sec">Full edition</div>
     <div class="card">
-      <h4>Pro</h4>
-      <p>Pro is a <b>one-time $0.99</b> purchase through the App Store — no subscription, ever. It adds unlimited recipes, paste import, four timers, grocery lists, export, and backup &amp; restore. Cooking and scaling stay fully free.</p>
-      <p><b>Restore purchase</b> asks the App Store whether this account already owns Pro and turns it back on — use it on a new phone or after reinstalling. If the App Store can't be reached, Recipe Keeper says so honestly, and nothing is charged.</p>
+      <h4>Everything is included</h4>
+      <p>This is the full edition of Recipe Keeper: unlimited recipes, paste import, four timers, grocery lists, export, and backup &amp; restore are all included. No in-app purchases, nothing held back.</p>
     </div>
 
     <div class="sec">Settings</div>
@@ -679,18 +663,17 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
           <path d="M30 45h17M30 56h17M30 67h12M61 45h17M61 56h17M61 67h12" stroke-width="5"/>
         </svg>
       </div>
-      <div class="bt"><b>Recipe Keeper Pro</b><span>One payment. Yours forever.</span></div>
+      <div class="bt"><b>Recipe Keeper</b><span>Full edition — everything included</span></div>
     </div>
     <div class="hero">
-      <div class="kick">Pro</div>
+      <div class="kick">Full edition</div>
       <h1>Every recipe. Yours for good.</h1>
-      <p>Cooking and scaling are free forever — Pro is for the whole cookbook, the pasted-in recipes, and the week-at-once shop.</p>
-      <div class="price-line num" style="font-size:24px">$0.99 <small>· one time · no subscription · no ads</small></div>
+      <p>Everything is included — the whole cookbook, the pasted-in recipes, and the week-at-once shop. No in-app purchases, nothing held back.</p>
     </div>
     <div class="card">
-      <h3>What Pro adds</h3>
+      <h3>What's included</h3>
       <ul class="ticks">
-        <li><b>Unlimited recipes</b> — free covers 25; Pro covers the whole shelf</li>
+        <li><b>Unlimited recipes</b> — the whole shelf, no cap</li>
         <li><b>Paste import</b> — bring a recipe in from anywhere in seconds</li>
         <li><b>Four timers at once</b> — pasta, sauce, roast and rest, together</li>
         <li><b>Grocery lists</b> — merged and scaled from your chosen recipes</li>
@@ -699,18 +682,14 @@ ul.ticks li::before{content:""; position:absolute; left:2px; top:11px; width:9px
       </ul>
     </div>
     <div class="card">
-      <h3>What Pro never changes</h3>
+      <h3>Always true</h3>
       <ul class="ticks">
-        <li>Cooking, scaling and the first timer stay fully free</li>
-        <li>No account, no sync, no cloud — Pro adds files, not a server</li>
+        <li>Cooking, scaling and every timer are included in full</li>
+        <li>No account, no sync, no cloud — files, not a server</li>
         <li>Every recipe you already keep stays exactly as it is</li>
       </ul>
-      <button class="btn primary block" style="margin-top:12px" id="btn-buy">Unlock Pro — $0.99</button>
-      <p style="text-align:center; font-size:13.5px; color:var(--muted); margin:10px 0 0">One payment. No subscription. Yours for good.</p>
-      <button class="btn ghost block" style="margin-top:8px" id="btn-buy-restore">Restore a past purchase</button>
-      <p id="pro-billing-status" style="margin-top:10px; font-size:13px; color:var(--muted)"></p>
     </div>
-    <button class="btn ghost block" id="btn-pro-back">Not now</button>
+    <button class="btn ghost block" id="btn-pro-back">Back</button>
   </section>
 </div>
 
@@ -856,7 +835,7 @@ const CATS = ['Breakfast','Mains','Sides','Desserts','Drinks','Other'];
 /* ---------- state ---------- */
 let S = load();
 let timers = loadTimers();
-let isPro = false;
+let isPro = true;
 let curId = null;            // recipe open on the detail screen
 let cookServings = 0;        // servings dial on the detail screen
 let cookIng = new Set(), cookSteps = new Set();  // session-only ticks
@@ -1135,7 +1114,6 @@ function renderHome(){
   renderTimerStrips();
 }
 $('cta-browse').addEventListener('click', ()=>go('recipes'));
-$('landing-pro').addEventListener('click', ()=>openSub('pro'));
 $('landing-help').addEventListener('click', ()=>openSub('help'));
 $('more-help').addEventListener('click', ()=>openSub('help'));
 
@@ -1148,9 +1126,7 @@ document.querySelectorAll('#rec-chips .chip').forEach(c=>c.addEventListener('cli
 $('rec-search').addEventListener('input', e=>{ recQuery = e.target.value.trim().toLowerCase(); renderRecipes(); });
 function renderRecipes(){
   const list = $('rec-list');
-  $('rec-sub').textContent = isPro
-    ? S.recipes.length + (S.recipes.length===1?' recipe':' recipes') + ' · Pro — unlimited'
-    : S.recipes.length + ' of ' + FREE_RECIPES + ' free recipes used';
+  $('rec-sub').textContent = S.recipes.length + (S.recipes.length===1?' recipe':' recipes') + ' · unlimited';
   let items = S.recipes.slice();
   if(recFilter === 'fav') items = items.filter(r=>r.favorite);
   else if(recFilter !== 'all') items = items.filter(r=>r.category===recFilter);
@@ -1172,17 +1148,13 @@ function renderRecipes(){
       '</button>').join('');
     list.querySelectorAll('[data-open]').forEach(b=>b.addEventListener('click', ()=>openRecipe(b.dataset.open, 'recipes')));
   }
-  $('rec-foot').textContent = isPro
-    ? 'Pro is on — keep as many recipes as you like.'
-    : 'Free includes ' + FREE_RECIPES + ' recipes with full cooking + scaling. Pro ($0.99, one time) makes it unlimited and adds paste import, grocery lists and your files.';
+  $('rec-foot').textContent = 'Everything is included — keep as many recipes as you like.';
   renderTimerStrips();
 }
 $('btn-add-recipe').addEventListener('click', ()=>{
-  if(!isPro && S.recipes.length >= FREE_RECIPES){ openSub('pro'); toast('Free covers ' + FREE_RECIPES + ' recipes — Pro unlocks unlimited'); return; }
   openRecipeForm(null);
 });
 $('btn-import').addEventListener('click', ()=>{
-  if(!isPro){ openSub('pro'); toast('Paste import is Pro — typing recipes in stays free'); return; }
   $('im-text').value = ''; $('im-status').textContent = ''; $('im-status').className = 'status-line';
   openSheet('sheet-import');
 });
@@ -1322,9 +1294,7 @@ function renderRecipe(){
   if(r.notes) $('d-notes').textContent = r.notes;
   $('btn-fav').textContent = r.favorite? '★ Favorited' : '☆ Favorite';
   $('d-foot').textContent = 'Added ' + fmtDate(r.createdAt) + ' · stored only on this phone';
-  $('timer-limit-note').textContent = isPro
-    ? 'Pro runs up to ' + PRO_TIMERS + ' timers at once.'
-    : 'Free runs one timer at a time. Pro runs four.';
+  $('timer-limit-note').textContent = 'Up to ' + PRO_TIMERS + ' timers at once.';
   renderDetailTimers();
 }
 $('sv-minus').addEventListener('click', ()=>{ const r = cur(); if(!r) return; if(cookServings > 1){ cookServings--; renderRecipe(); } });
@@ -1336,7 +1306,7 @@ $('btn-cooked').addEventListener('click', ()=>{ celebrate(); toast('Cooked it �
 
 /* ================= TIMERS ================= */
 function activeTimers(){ return timers.filter(t=>!t.done); }
-function timerLimit(){ return isPro? PRO_TIMERS : FREE_TIMERS; }
+function timerLimit(){ return PRO_TIMERS; }
 function renderTimerStrips(){
   const html = timers.length? timers.map(t=>{
     const left = t.endsAt - Date.now();
@@ -1378,8 +1348,7 @@ function tickTimers(){
 setInterval(tickTimers, 250);
 $('btn-add-timer').addEventListener('click', ()=>{
   if(activeTimers().length >= timerLimit()){
-    if(!isPro){ openSub('pro'); toast('Free runs one timer — Pro runs four at once'); }
-    else toast('Four timers are already running — clear one first');
+    toast('Four timers are already running — clear one first');
     return;
   }
   const r = cur();
@@ -1407,7 +1376,6 @@ $('tm-start').addEventListener('click', ()=>{
 function groKey(name, unit){ return name.trim().toLowerCase() + '|' + unit.trim().toLowerCase(); }
 $('btn-groadd').addEventListener('click', ()=>{
   const r = cur(); if(!r) return;
-  if(!isPro){ openSub('pro'); toast('Grocery lists are Pro — cooking stays free'); return; }
   if(!r.ingredients.length){ toast('This recipe has no ingredients to add'); return; }
   $('ga-servings').value = cookServings || r.servings;
   openSheet('sheet-groadd');
@@ -1431,14 +1399,14 @@ $('ga-add').addEventListener('click', ()=>{
   renderHome();
 });
 function renderGrocery(){
-  $('gro-gate').style.display = isPro? 'none' : 'block';
+  $('gro-gate').style.display = 'none';
   $('gro-sub').textContent = S.grocery.length
     ? S.grocery.filter(g=>!g.done).length + ' to buy · ' + S.grocery.filter(g=>g.done).length + ' in the basket'
     : 'Built from your recipes';
   const list = $('gro-list');
   if(!S.grocery.length){
     list.innerHTML = '<div class="empty"><b>Nothing on the list</b>' +
-      (isPro? 'Open a recipe and tap “Add to grocery list” — its ingredients land here, scaled and merged.' : 'With Pro, ingredients from your recipes land here — scaled and merged.') + '</div>';
+      'Open a recipe and tap “Add to grocery list” — its ingredients land here, scaled and merged.' + '</div>';
   } else {
     list.innerHTML = S.grocery.map(g=>
       '<button class="groitem' + (g.done? ' done' : '') + '" data-gro="' + g.id + '">' +
@@ -1452,7 +1420,6 @@ function renderGrocery(){
   }
   $('gro-actions').style.display = S.grocery.length? 'block' : 'none';
 }
-$('gro-seepro').addEventListener('click', ()=>openSub('pro'));
 function groceryText(){
   if(!S.grocery.length) return 'Grocery list — empty';
   return 'Grocery list — Recipe Keeper — ' + today() + '\n\n' + S.grocery.map(g=>
@@ -1562,79 +1529,27 @@ function celebrate(){
   }catch(e){}
 }
 
-/* ================= PRO / BILLING ================= */
-/* Entitlement = App Store purchase (LSPRO) only on iOS. */
-function purchaseOwned(){ try{ return localStorage.getItem(LSPRO) === '1'; }catch(e){ return false; } }
-function refreshPro(){ isPro = purchaseOwned(); }
+/* ================= PRO — FULL EDITION (2026-12-27) ================= */
+/* Paid-upfront full edition: everything is included. isPro is pinned true;
+   no purchase, restore, or billing flow exists in this build. */
+function purchaseOwned(){ return true; }
+function refreshPro(){ isPro = true; }
 function renderProState(){
-  $('pro-state-title').textContent = isPro? 'Pro is on' : 'Free version';
-  $('pro-state-sub').textContent = isPro
-    ? 'Unlimited recipes, paste import, four timers, grocery lists, export and backup. Thank you.'
-    : 'Cooking, scaling and one timer are fully free. Pro adds the unlimited shelf, paste import, four timers, grocery lists and your files.';
-  $('btn-gopro').style.display = isPro? 'none' : 'block';
-  $('btn-buy').style.display = isPro? 'none' : 'block';
+  $('pro-state-title').textContent = 'Everything is included';
+  $('pro-state-sub').textContent = 'Unlimited recipes, paste import, four timers, grocery lists, export and backup — everything is included. No in-app purchases, nothing held back.';
 }
-$('btn-gopro').addEventListener('click', ()=>buyPro());
-$('btn-buy').addEventListener('click', ()=>buyPro());
 $('btn-pro-screen').addEventListener('click', ()=>openSub('pro'));
 $('btn-pro-back').addEventListener('click', ()=>goBack());
 $('btn-pro-backtop').addEventListener('click', ()=>goBack());
 $('btn-help-back').addEventListener('click', ()=>goBack());
 ['sb-recipe','sb-import','sb-timer','sb-groadd','sb-confirm'].forEach(id=>$(id).addEventListener('click', closeSheets));
 
-$('btn-restore-purchase').addEventListener('click', ()=>restorePurchase());
-$('btn-buy-restore').addEventListener('click', ()=>restorePurchase());
-function billingLine(txt){
-  $('billing-status').textContent = txt; $('pro-billing-status').textContent = txt;
-}
-let billingSeq = 0;
-function buyPro(){
-  if(isPro){ toast('Pro is already on'); return; }
-  if(window.BillingBridge && BillingBridge.buy){
-    billingLine('Opening App Store checkout…');
-    const seq = billingSeq;
-    setTimeout(()=>{ if(billingSeq===seq && !isPro)
-      billingLine('The App Store didn\'t respond — nothing was charged. Check your connection, or use Restore if you already bought Pro.'); }, 7000);
-    BillingBridge.buy();
-  } else {
-    billingLine('App Store billing isn\'t available in this preview — nothing was charged.');
-    toast('Billing unavailable here — nothing charged');
-  }
-}
-function restorePurchase(){
-  if(window.BillingBridge && BillingBridge.restore){
-    billingLine('Checking the App Store for a past purchase…');
-    const seq = billingSeq;
-    setTimeout(()=>{ if(billingSeq===seq && !isPro)
-      billingLine('The App Store didn\'t respond — nothing was changed.'); }, 8000);
-    BillingBridge.restore();
-  } else billingLine('App Store billing isn\'t available in this preview.');
-}
-window.__onBilling = function(b){
-  try{
-    if(!b) return;
-    if(typeof b === 'string'){ try{ b = JSON.parse(b); }catch(e){ return; } }
-    billingSeq++;
-    if(b.owned){ try{ localStorage.setItem(LSPRO,'1'); }catch(e){} refreshPro();
-      billingLine('Pro is active on this device.'); }
-    else if(b.status === 'ready'){ billingLine('The App Store is ready' + (b.price? ' — Pro is ' + b.price + ', one time.' : '.')); }
-    else if(b.status === 'unavailable'){ billingLine('App Store billing is unavailable on this device right now.'); }
-    else if(b.status === 'connecting'){ billingLine('Connecting to the App Store…'); }
-    if(b.debug && b.status !== 'ready' && !b.owned) billingLine('App Store billing: ' + b.status + ' (' + b.debug + ')');
-    renderProState();
-    if(curView === 'recipes') renderRecipes();
-    if(curView === 'grocery') renderGrocery();
-  }catch(e){}
-};
+window.__onBilling = function(){};
 window.__onNativeResume = function(){ tickTimers(); };
 refreshPro();
-if(window.BillingBridge && BillingBridge.getState){ try{ const st = BillingBridge.getState(); if(st) window.__onBilling(st); }catch(e){} }
 
 /* ================= EXPORT / BACKUP / RESTORE ================= */
-function gateData(){
-  if(isPro) return true;
-  openSub('pro'); toast('Export & backup are Pro — cooking itself stays free'); return false;
-}
+function gateData(){ return true; }
 function csvCell(v){ v = String(v==null?'':v); return /[",\n]/.test(v)? '"' + v.replace(/"/g,'""') + '"' : v; }
 function buildCSV(){
   const head = ['Recipe','Category','Servings','Time (min)','Qty','Unit','Ingredient','Note','Source'];
